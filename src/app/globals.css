@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #FAF6EF;
+  --color-accent-maroon: #6E1E2C;
+  --color-accent-gold: #C0975A;
+  --color-secondary-green: #1F3A2C;
+
+  --color-background: var(--color-primary);
+  --color-foreground: var(--color-accent-maroon);
+
+  --font-serif: var(--font-cormorant), "Times New Roman", serif;
+  --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
